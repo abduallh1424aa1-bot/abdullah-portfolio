@@ -166,7 +166,7 @@ T = {
                 "role": "مطور ومختبر Odoo",
                 "org": "شركة الجريسي للخدمات الإلكترونية",
                 "date": "تاريخ الانضمام: 18 أغسطس 2024",
-                "desc": "التنسيق بين فريق التطوير وفريق الجودة، واختبار خدمات Odoo في أكثر من 5 لوحات تحكم.",
+                "desc": "التنسيق المستمر بين فريق التطوير وفريق ضمان الجودة (QA)، والمشاركة في تطوير واختبار وتحسين أكثر من 5 لوحات تحكم ضمن مشروع Odoo، مع متابعة دورات الاختبار والتحقق من جودة الخدمات ومطابقتها للمتطلبات الوظيفية طوال مراحل المشروع..",
                 "tasks": [
                     "التنسيق بين فريق التطوير الداخلي في موهبة وفريق ضمان الجودة (QA).",
                     "العمل على أكثر من 5 لوحات تحكم لخدمات مختلفة داخل نظام Odoo.",
@@ -300,10 +300,10 @@ T = {
                 "skills": SK_IT,
             },
             {
-                "role": "Odoo Systems Coordinator & QA Tester",
+                "role": "Odoo Developer & QA Tester",
                 "org": "Al-Jreisi Electronic Services Company",
                 "date": "Joined: 18 August 2024",
-                "desc": "Coordinating between the development and QA teams, and testing Odoo services across 5+ dashboards.",
+                "desc": "Continuous coordination between the Development and Quality Assurance (QA) teams, contributing to the development, testing, and enhancement of more than five Odoo dashboards within a long-term project. Conducting recurring functional tests and validating service quality and compliance with business requirements throughout project phases.",
                 "tasks": [
                     "Coordinating between Mawhiba's internal development team and the quality assurance (QA) team.",
                     "Working on more than 5 dashboards for different services within the Odoo system.",

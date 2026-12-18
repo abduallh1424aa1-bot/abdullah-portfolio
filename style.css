@@ -398,7 +398,7 @@ body,
 
 /* بطاقة وحدة بعرض محدد (غيّر 440px لو تبغاها أعرض أو أضيق) */
 .two.single {
-    grid-template-columns: minmax(280px, 440px);
+    grid-template-columns: minmax(100px, 440px);
 }
 
 .card {
